@@ -1,5 +1,7 @@
 # electro-lean ⚡️
 
+[![Proofs and simulations](https://img.shields.io/github/actions/workflow/status/vicgalle/electro-lean/check.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=proofs%20%2B%20simulations)](https://github.com/vicgalle/electro-lean/actions/workflows/check.yml)
+
 electro-lean is a Lean 4 library for designing small electronic circuits from a specification. You
 describe the electrical behaviour you need as a type, and `by synth` searches for a circuit made of
 standard component values that has it. The result comes with a proof, checked by Lean, that the circuit
