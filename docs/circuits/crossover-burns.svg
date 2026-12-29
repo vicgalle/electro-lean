@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="406" height="160" viewBox="-62 -62 406 160" role="img">
+<title>Textbook crossover, overloaded: in ─ series 470uH 3.2A ─ shunt 6.8uF ─ out</title>
+<style>
+.w,.p{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.p{stroke-width:2}
+.t{stroke-width:1.5}.glow{opacity:.14}
+text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.v{font-size:13px;font-weight:600}.n{font-size:11px}.n.hot{font-weight:700}
+.card{fill:#ffffff;stroke:#d0d7de}.w,.p{stroke:#59636e}.p{stroke:#0969da}.p.hot{stroke:#cf222e}.d{fill:#59636e}.t{fill:#ffffff;stroke:#59636e}.glow{fill:#cf222e}text{fill:#1f2328}.n{fill:#59636e}.n.hot{fill:#cf222e}
+@media (prefers-color-scheme:dark){.card{fill:#0d1117;stroke:#30363d}.w,.p{stroke:#9198a1}.p{stroke:#58a6ff}.p.hot{stroke:#ff6a61}.d{fill:#9198a1}.t{fill:#0d1117;stroke:#9198a1}.glow{fill:#ff6a61}text{fill:#e6edf3}.n{fill:#9198a1}.n.hot{fill:#ff6a61}}
+</style>
+<rect class="card" x="-62.5" y="-62.5" width="405" height="159" rx="8"/>
+<path class="w" d="M0 0H60"/>
+<circle class="glow" cx="81" cy="0" r="30"/>
+<path class="p hot" transform="translate(81 0)" d="M-21 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0"/>
+<text class="v" x="81" y="-32" text-anchor="middle">470 µH 3.2 A</text>
+<text class="n hot" x="81" y="-17" text-anchor="middle">5.43 A, 170 % of rating</text>
+<path class="w" d="M102 0H158"/>
+<path class="w" d="M158 0H170"/>
+<circle class="d" cx="170" cy="0" r="3"/>
+<path class="w" d="M170 0V21M170 63V76"/>
+<path class="p" transform="translate(170 42) rotate(90)" d="M-21 0H-4M4 0H21M-4-11V11M4-11V11"/>
+<text class="v" x="187" y="40" text-anchor="start">6.8 µF</text>
+<text class="n" x="187" y="55" text-anchor="start">35.5 V, 71 % of rating</text>
+<path class="w" d="M160 76H180M164 80H176M168 84H172"/>
+<path class="w" d="M170 0H182"/>
+<path class="w" d="M182 0H206"/>
+<circle class="t" cx="0" cy="0" r="4"/>
+<text class="v" x="-11" y="-3" text-anchor="end">in</text>
+<text class="n" x="-11" y="12" text-anchor="end">±28 V</text>
+<circle class="t" cx="206" cy="0" r="4"/>
+<text class="v" x="217" y="-3" text-anchor="start">out</text>
+<text class="n" x="217" y="12" text-anchor="start">8 Ω woofer</text>
+</svg>

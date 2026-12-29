@@ -1,0 +1,12 @@
+name = "electroLean"
+version = "0.1.0"
+defaultTargets = ["ElectroLean", "Examples"]
+
+[[lean_lib]]
+name = "ElectroLean"
+# Native code for the synthesizer, so that `by synth` searches at compiled speed.
+precompileModules = true
+
+[[lean_lib]]
+name = "Examples"
+globs = ["Examples.+"]

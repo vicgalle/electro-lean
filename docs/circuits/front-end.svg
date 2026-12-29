@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="378" height="198" viewBox="-81 -48 378 198" role="img">
+<title>Sensor front end: in ─ non-inverting amp (Rf 360kΩ, Rg 11kΩ) ─ series 910Ω ─ shunt 220nF ─ out</title>
+<style>
+.w,.p{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.p{stroke-width:2}
+.t{stroke-width:1.5}.glow{opacity:.14}
+text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.v{font-size:13px;font-weight:600}.n{font-size:11px}.n.hot{font-weight:700}
+.card{fill:#ffffff;stroke:#d0d7de}.w,.p{stroke:#59636e}.p{stroke:#0969da}.p.hot{stroke:#cf222e}.d{fill:#59636e}.t{fill:#ffffff;stroke:#59636e}.glow{fill:#cf222e}text{fill:#1f2328}.n{fill:#59636e}.n.hot{fill:#cf222e}
+@media (prefers-color-scheme:dark){.card{fill:#0d1117;stroke:#30363d}.w,.p{stroke:#9198a1}.p{stroke:#58a6ff}.p.hot{stroke:#ff6a61}.d{fill:#9198a1}.t{fill:#0d1117;stroke:#9198a1}.glow{fill:#ff6a61}text{fill:#e6edf3}.n{fill:#9198a1}.n.hot{fill:#ff6a61}}
+</style>
+<rect class="card" x="-81.5" y="-48.5" width="377" height="197" rx="8"/>
+<path class="w" d="M0 0H40"/>
+<path class="p" transform="translate(40 0)" d="M0-14V38L44 12ZM5 0H13M9-4V4M5 24H13"/>
+<path class="w" d="M40 24H22V77M22 66H41M83 66H102V0M84 12H102M22 119V128"/>
+<circle class="d" cx="102" cy="12" r="3"/>
+<circle class="d" cx="22" cy="66" r="3"/>
+<path class="p" transform="translate(62 66)" d="M-21 0L-17.5-7L-10.5 7L-3.5-7L3.5 7L10.5-7L17.5 7L21 0"/>
+<path class="p" transform="translate(22 98) rotate(90)" d="M-21 0L-17.5-7L-10.5 7L-3.5-7L3.5 7L10.5-7L17.5 7L21 0"/>
+<text class="v" x="62" y="54" text-anchor="middle">360 kΩ</text>
+<text class="v" x="39" y="103" text-anchor="start">11 kΩ</text>
+<path class="w" d="M12 128H32M16 132H28M20 136H24"/>
+<path class="w" d="M102 0H112"/>
+<path class="w" d="M112 0H125"/>
+<path class="p" transform="translate(146 0)" d="M-21 0L-17.5-7L-10.5 7L-3.5-7L3.5 7L10.5-7L17.5 7L21 0"/>
+<text class="v" x="146" y="-17" text-anchor="middle">910 Ω</text>
+<path class="w" d="M167 0H180"/>
+<path class="w" d="M180 0H192"/>
+<circle class="d" cx="192" cy="0" r="3"/>
+<path class="w" d="M192 0V21M192 63V76"/>
+<path class="p" transform="translate(192 42) rotate(90)" d="M-21 0H-4M4 0H21M-4-11V11M4-11V11"/>
+<text class="v" x="209" y="47" text-anchor="start">220 nF</text>
+<path class="w" d="M182 76H202M186 80H198M190 84H194"/>
+<path class="w" d="M192 0H204"/>
+<path class="w" d="M204 0H228"/>
+<circle class="t" cx="0" cy="0" r="4"/>
+<text class="v" x="-11" y="-3" text-anchor="end">in</text>
+<text class="n" x="-11" y="12" text-anchor="end">0–100 mV</text>
+<circle class="t" cx="228" cy="0" r="4"/>
+<text class="v" x="239" y="-3" text-anchor="start">out</text>
+<text class="n" x="239" y="12" text-anchor="start">to ADC</text>
+</svg>

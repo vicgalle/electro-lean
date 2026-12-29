@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="559" height="194" viewBox="-93 -96 559 194" role="img">
+<title>Voice preamplifier: in ─ series 330nF ─ inverting amp (Rin 10kΩ, Rf 910kΩ) ─ series 820Ω ─ shunt 10nF ─ out</title>
+<style>
+.w,.p{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.p{stroke-width:2}
+.t{stroke-width:1.5}.glow{opacity:.14}
+text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.v{font-size:13px;font-weight:600}.n{font-size:11px}.n.hot{font-weight:700}
+.card{fill:#ffffff;stroke:#d0d7de}.w,.p{stroke:#59636e}.p{stroke:#0969da}.p.hot{stroke:#cf222e}.d{fill:#59636e}.t{fill:#ffffff;stroke:#59636e}.glow{fill:#cf222e}text{fill:#1f2328}.n{fill:#59636e}.n.hot{fill:#cf222e}
+@media (prefers-color-scheme:dark){.card{fill:#0d1117;stroke:#30363d}.w,.p{stroke:#9198a1}.p{stroke:#58a6ff}.p.hot{stroke:#ff6a61}.d{fill:#9198a1}.t{fill:#0d1117;stroke:#9198a1}.glow{fill:#ff6a61}text{fill:#e6edf3}.n{fill:#9198a1}.n.hot{fill:#ff6a61}}
+</style>
+<rect class="card" x="-93.5" y="-96.5" width="558" height="193" rx="8"/>
+<path class="w" d="M0 0H13"/>
+<path class="p" transform="translate(34 0)" d="M-21 0H-4M4 0H21M-4-11V11M4-11V11"/>
+<text class="v" x="34" y="-17" text-anchor="middle">330 nF</text>
+<path class="w" d="M55 0H68"/>
+<path class="w" d="M68 0H81"/>
+<path class="p" transform="translate(102 0)" d="M-21 0L-17.5-7L-10.5 7L-3.5-7L3.5 7L10.5-7L17.5 7L21 0"/>
+<text class="v" x="102" y="-17" text-anchor="middle">10 kΩ</text>
+<path class="w" d="M123 0H136"/>
+<path class="w" d="M136 0H160"/>
+<circle class="d" cx="136" cy="0" r="3"/>
+<circle class="d" cx="222" cy="0" r="3"/>
+<path class="p" transform="translate(160 0)" d="M0-14V38L44 12ZM5 0H13M5 24H13M9 20V28"/>
+<path class="w" d="M160 24H148V46M136 0V-50H161M203-50H222V12M204 12H222"/>
+<path class="p" transform="translate(182 -50)" d="M-21 0L-17.5-7L-10.5 7L-3.5-7L3.5 7L10.5-7L17.5 7L21 0"/>
+<text class="v" x="182" y="-64" text-anchor="middle">910 kΩ</text>
+<path class="w" d="M138 46H158M142 50H154M146 54H150"/>
+<path class="w" d="M222 0H232"/>
+<path class="w" d="M232 0H245"/>
+<path class="p" transform="translate(266 0)" d="M-21 0L-17.5-7L-10.5 7L-3.5-7L3.5 7L10.5-7L17.5 7L21 0"/>
+<text class="v" x="266" y="-17" text-anchor="middle">820 Ω</text>
+<path class="w" d="M287 0H300"/>
+<path class="w" d="M300 0H312"/>
+<circle class="d" cx="312" cy="0" r="3"/>
+<path class="w" d="M312 0V21M312 63V76"/>
+<path class="p" transform="translate(312 42) rotate(90)" d="M-21 0H-4M4 0H21M-4-11V11M4-11V11"/>
+<text class="v" x="329" y="47" text-anchor="start">10 nF</text>
+<path class="w" d="M302 76H322M306 80H318M310 84H314"/>
+<path class="w" d="M312 0H324"/>
+<path class="w" d="M324 0H348"/>
+<circle class="t" cx="0" cy="0" r="4"/>
+<text class="v" x="-11" y="-3" text-anchor="end">in</text>
+<text class="n" x="-11" y="12" text-anchor="end">microphone</text>
+<circle class="t" cx="348" cy="0" r="4"/>
+<text class="v" x="359" y="-3" text-anchor="start">out</text>
+<text class="n" x="359" y="12" text-anchor="start">300 Hz – 3 kHz</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="146" viewBox="-87 -48 256 146" role="img">
+<title>LED on a microcontroller pin: in ─ series 270Ω ─ shunt diode (1.4–2.4V) ─ out</title>
+<style>
+.w,.p{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.p{stroke-width:2}
+.t{stroke-width:1.5}.glow{opacity:.14}
+text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.v{font-size:13px;font-weight:600}.n{font-size:11px}.n.hot{font-weight:700}
+.card{fill:#ffffff;stroke:#d0d7de}.w,.p{stroke:#59636e}.p{stroke:#0969da}.p.hot{stroke:#cf222e}.d{fill:#59636e}.t{fill:#ffffff;stroke:#59636e}.glow{fill:#cf222e}text{fill:#1f2328}.n{fill:#59636e}.n.hot{fill:#cf222e}
+@media (prefers-color-scheme:dark){.card{fill:#0d1117;stroke:#30363d}.w,.p{stroke:#9198a1}.p{stroke:#58a6ff}.p.hot{stroke:#ff6a61}.d{fill:#9198a1}.t{fill:#0d1117;stroke:#9198a1}.glow{fill:#ff6a61}text{fill:#e6edf3}.n{fill:#9198a1}.n.hot{fill:#ff6a61}}
+</style>
+<rect class="card" x="-87.5" y="-48.5" width="255" height="145" rx="8"/>
+<path class="w" d="M0 0H13"/>
+<path class="p" transform="translate(34 0)" d="M-21 0L-17.5-7L-10.5 7L-3.5-7L3.5 7L10.5-7L17.5 7L21 0"/>
+<text class="v" x="34" y="-17" text-anchor="middle">270 Ω</text>
+<path class="w" d="M55 0H68"/>
+<path class="w" d="M68 0H80"/>
+<circle class="d" cx="80" cy="0" r="3"/>
+<path class="w" d="M80 0V21M80 63V76"/>
+<path class="p" transform="translate(80 42) rotate(90)" d="M-21 0H-8M8 0H21M-8-8L8 0L-8 8ZM8-9V9M-4 12L-10 20M-10 20l.6-4.6M-10 20l4.2-1.9M5 12L-1 20M-1 20l.6-4.6M-1 20l4.2-1.9"/>
+<text class="v" x="97" y="47" text-anchor="start">red LED</text>
+<path class="w" d="M70 76H90M74 80H86M78 84H82"/>
+<path class="w" d="M80 0H92"/>
+<path class="w" d="M92 0H116"/>
+<circle class="t" cx="0" cy="0" r="4"/>
+<text class="v" x="-11" y="-3" text-anchor="end">in</text>
+<text class="n" x="-11" y="12" text-anchor="end">3.3 V pin</text>
+<circle class="t" cx="116" cy="0" r="4"/>
+<text class="v" x="127" y="4" text-anchor="start">out</text>
+</svg>

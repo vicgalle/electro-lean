@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="486" height="146" viewBox="-75 -48 486 146" role="img">
+<title>Seventh-order low-pass: in ─ shunt 4.7nF ─ series 9.1uH ─ shunt 8.2nF ─ series 9.1uH ─ shunt 9.1nF ─ series 8.2uH ─ shunt 4.3nF ─ out</title>
+<style>
+.w,.p{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.p{stroke-width:2}
+.t{stroke-width:1.5}.glow{opacity:.14}
+text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.v{font-size:13px;font-weight:600}.n{font-size:11px}.n.hot{font-weight:700}
+.card{fill:#ffffff;stroke:#d0d7de}.w,.p{stroke:#59636e}.p{stroke:#0969da}.p.hot{stroke:#cf222e}.d{fill:#59636e}.t{fill:#ffffff;stroke:#59636e}.glow{fill:#cf222e}text{fill:#1f2328}.n{fill:#59636e}.n.hot{fill:#cf222e}
+@media (prefers-color-scheme:dark){.card{fill:#0d1117;stroke:#30363d}.w,.p{stroke:#9198a1}.p{stroke:#58a6ff}.p.hot{stroke:#ff6a61}.d{fill:#9198a1}.t{fill:#0d1117;stroke:#9198a1}.glow{fill:#ff6a61}text{fill:#e6edf3}.n{fill:#9198a1}.n.hot{fill:#ff6a61}}
+</style>
+<rect class="card" x="-75.5" y="-48.5" width="485" height="145" rx="8"/>
+<path class="w" d="M0 0H24"/>
+<circle class="d" cx="24" cy="0" r="3"/>
+<path class="w" d="M24 0V21M24 63V76"/>
+<path class="p" transform="translate(24 42) rotate(90)" d="M-21 0H-4M4 0H21M-4-11V11M4-11V11"/>
+<text class="v" x="41" y="47" text-anchor="start">4.7 nF</text>
+<path class="w" d="M14 76H34M18 80H30M22 84H26"/>
+<path class="w" d="M24 0H36"/>
+<path class="w" d="M36 0H49"/>
+<path class="p" transform="translate(70 0)" d="M-21 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0"/>
+<text class="v" x="70" y="-17" text-anchor="middle">9.1 µH</text>
+<path class="w" d="M91 0H104"/>
+<path class="w" d="M104 0H116"/>
+<circle class="d" cx="116" cy="0" r="3"/>
+<path class="w" d="M116 0V21M116 63V76"/>
+<path class="p" transform="translate(116 42) rotate(90)" d="M-21 0H-4M4 0H21M-4-11V11M4-11V11"/>
+<text class="v" x="133" y="47" text-anchor="start">8.2 nF</text>
+<path class="w" d="M106 76H126M110 80H122M114 84H118"/>
+<path class="w" d="M116 0H128"/>
+<path class="w" d="M128 0H141"/>
+<path class="p" transform="translate(162 0)" d="M-21 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0"/>
+<text class="v" x="162" y="-17" text-anchor="middle">9.1 µH</text>
+<path class="w" d="M183 0H196"/>
+<path class="w" d="M196 0H208"/>
+<circle class="d" cx="208" cy="0" r="3"/>
+<path class="w" d="M208 0V21M208 63V76"/>
+<path class="p" transform="translate(208 42) rotate(90)" d="M-21 0H-4M4 0H21M-4-11V11M4-11V11"/>
+<text class="v" x="225" y="47" text-anchor="start">9.1 nF</text>
+<path class="w" d="M198 76H218M202 80H214M206 84H210"/>
+<path class="w" d="M208 0H220"/>
+<path class="w" d="M220 0H233"/>
+<path class="p" transform="translate(254 0)" d="M-21 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0a5.25 5.25 0 0 1 10.5 0"/>
+<text class="v" x="254" y="-17" text-anchor="middle">8.2 µH</text>
+<path class="w" d="M275 0H288"/>
+<path class="w" d="M288 0H300"/>
+<circle class="d" cx="300" cy="0" r="3"/>
+<path class="w" d="M300 0V21M300 63V76"/>
+<path class="p" transform="translate(300 42) rotate(90)" d="M-21 0H-4M4 0H21M-4-11V11M4-11V11"/>
+<text class="v" x="317" y="47" text-anchor="start">4.3 nF</text>
+<path class="w" d="M290 76H310M294 80H306M298 84H302"/>
+<path class="w" d="M300 0H312"/>
+<path class="w" d="M312 0H336"/>
+<circle class="t" cx="0" cy="0" r="4"/>
+<text class="v" x="-11" y="-3" text-anchor="end">in</text>
+<text class="n" x="-11" y="12" text-anchor="end">49–51 Ω</text>
+<circle class="t" cx="336" cy="0" r="4"/>
+<text class="v" x="347" y="-3" text-anchor="start">out</text>
+<text class="n" x="347" y="12" text-anchor="start">45–55 Ω</text>
+</svg>

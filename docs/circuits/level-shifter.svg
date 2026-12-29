@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="204" viewBox="-100 -142 414 204" role="img">
+<title>Level shifter: in ─ NMOS switch (on at 2.5V, Rd 1kΩ) ─ NMOS switch (on at 2.5V, Rd 1kΩ) ─ out</title>
+<style>
+.w,.p{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.p{stroke-width:2}
+.t{stroke-width:1.5}.glow{opacity:.14}
+text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.v{font-size:13px;font-weight:600}.n{font-size:11px}.n.hot{font-weight:700}
+.card{fill:#ffffff;stroke:#d0d7de}.w,.p{stroke:#59636e}.p{stroke:#0969da}.p.hot{stroke:#cf222e}.d{fill:#59636e}.t{fill:#ffffff;stroke:#59636e}.glow{fill:#cf222e}text{fill:#1f2328}.n{fill:#59636e}.n.hot{fill:#cf222e}
+@media (prefers-color-scheme:dark){.card{fill:#0d1117;stroke:#30363d}.w,.p{stroke:#9198a1}.p{stroke:#58a6ff}.p.hot{stroke:#ff6a61}.d{fill:#9198a1}.t{fill:#0d1117;stroke:#9198a1}.glow{fill:#ff6a61}text{fill:#e6edf3}.n{fill:#9198a1}.n.hot{fill:#ff6a61}}
+</style>
+<rect class="card" x="-100.5" y="-142.5" width="413" height="203" rx="8"/>
+<path class="w" d="M0 0H10"/>
+<path class="p" transform="translate(32 0)" d="M-22 0H-12M-12-9V9M-6-13V-7M-6-3V3M-6 7V13M-6-10H8V-26M-6 10H8V26M-6 0H8V10M-5 0l5-3.5M-5 0l5 3.5M20 0a20 20 0 1 1-40 0a20 20 0 1 1 40 0"/>
+<text class="v" x="60" y="28" text-anchor="start">N-MOSFET</text>
+<path class="w" d="M40-26V-59M40-38H78V0M40-101V-110"/>
+<path class="w" d="M40 26V40"/>
+<circle class="d" cx="40" cy="-38" r="3"/>
+<path class="p" transform="translate(40 -80) rotate(90)" d="M-21 0L-17.5-7L-10.5 7L-3.5-7L3.5 7L10.5-7L17.5 7L21 0"/>
+<text class="v" x="57" y="-75" text-anchor="start">1 kΩ</text>
+<path class="w" d="M30 -110H50"/>
+<text class="n" x="40" y="-117" text-anchor="middle">supply</text>
+<path class="w" d="M30 40H50M34 44H46M38 48H42"/>
+<path class="w" d="M78 0H88"/>
+<path class="w" d="M88 0H125"/>
+<path class="p" transform="translate(147 0)" d="M-22 0H-12M-12-9V9M-6-13V-7M-6-3V3M-6 7V13M-6-10H8V-26M-6 10H8V26M-6 0H8V10M-5 0l5-3.5M-5 0l5 3.5M20 0a20 20 0 1 1-40 0a20 20 0 1 1 40 0"/>
+<text class="v" x="175" y="28" text-anchor="start">N-MOSFET</text>
+<path class="w" d="M155-26V-59M155-38H193V0M155-101V-110"/>
+<path class="w" d="M155 26V40"/>
+<circle class="d" cx="155" cy="-38" r="3"/>
+<path class="p" transform="translate(155 -80) rotate(90)" d="M-21 0L-17.5-7L-10.5 7L-3.5-7L3.5 7L10.5-7L17.5 7L21 0"/>
+<text class="v" x="172" y="-75" text-anchor="start">1 kΩ</text>
+<path class="w" d="M145 -110H165"/>
+<text class="n" x="155" y="-117" text-anchor="middle">supply</text>
+<path class="w" d="M145 40H165M149 44H161M153 48H157"/>
+<path class="w" d="M193 0H203"/>
+<path class="w" d="M203 0H227"/>
+<circle class="t" cx="0" cy="0" r="4"/>
+<text class="v" x="-11" y="-3" text-anchor="end">in</text>
+<text class="n" x="-11" y="12" text-anchor="end">3.3 V logic</text>
+<circle class="t" cx="227" cy="0" r="4"/>
+<text class="v" x="238" y="-3" text-anchor="start">out</text>
+<text class="n" x="238" y="12" text-anchor="start">5 V logic</text>
+</svg>

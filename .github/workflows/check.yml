@@ -1,0 +1,28 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      # Installs Lean and builds the library, the proofs and the examples.
+      - uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: false
+      # Runs the README's code, redraws the schematics and compares with the simulator.
+      - run: ./scripts/check.sh
+      - if: failure()
+        run: tail -n 40 out/*.log

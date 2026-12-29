@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="627" height="186" viewBox="-69 -88 627 186" role="img">
+<title>Regulator, overloaded: in ─ series 1kΩ ─ shunt diode (5.1–6.1V) ─ NPN follower (β ≥ 30) ─ out</title>
+<style>
+.w,.p{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.p{stroke-width:2}
+.t{stroke-width:1.5}.glow{opacity:.14}
+text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.v{font-size:13px;font-weight:600}.n{font-size:11px}.n.hot{font-weight:700}
+.card{fill:#ffffff;stroke:#d0d7de}.w,.p{stroke:#59636e}.p{stroke:#0969da}.p.hot{stroke:#cf222e}.d{fill:#59636e}.t{fill:#ffffff;stroke:#59636e}.glow{fill:#cf222e}text{fill:#1f2328}.n{fill:#59636e}.n.hot{fill:#cf222e}
+@media (prefers-color-scheme:dark){.card{fill:#0d1117;stroke:#30363d}.w,.p{stroke:#9198a1}.p{stroke:#58a6ff}.p.hot{stroke:#ff6a61}.d{fill:#9198a1}.t{fill:#0d1117;stroke:#9198a1}.glow{fill:#ff6a61}text{fill:#e6edf3}.n{fill:#9198a1}.n.hot{fill:#ff6a61}}
+</style>
+<rect class="card" x="-69.5" y="-88.5" width="626" height="185" rx="8"/>
+<path class="w" d="M0 0H54"/>
+<path class="p" transform="translate(75 0)" d="M-21 0L-17.5-7L-10.5 7L-3.5-7L3.5 7L10.5-7L17.5 7L21 0"/>
+<text class="v" x="75" y="-32" text-anchor="middle">1 kΩ</text>
+<text class="n" x="75" y="-17" text-anchor="middle">99 mW, 40 % of rating</text>
+<path class="w" d="M96 0H146"/>
+<path class="w" d="M146 0H158"/>
+<circle class="d" cx="158" cy="0" r="3"/>
+<path class="w" d="M158 0V21M158 63V76"/>
+<path class="p" transform="translate(158 42) rotate(-90)" d="M-21 0H-8M8 0H21M-8-8L8 0L-8 8ZM3-12L8-9V9L13 12"/>
+<text class="v" x="175" y="40" text-anchor="start">5.6 V Zener</text>
+<text class="n" x="175" y="55" text-anchor="start">61 mW, 18 % of rating</text>
+<path class="w" d="M148 76H168M152 80H164M156 84H160"/>
+<path class="w" d="M158 0H170"/>
+<path class="w" d="M170 0H290"/>
+<circle class="glow" cx="312" cy="0" r="30"/>
+<path class="p hot" transform="translate(312 0)" d="M-22 0H-8M-8-12V12M-8-5L8-15V-26M-8 5L8 15V26M7 14.5l-6.5-.6M7 14.5l-3-5.6M20 0a20 20 0 1 1-40 0a20 20 0 1 1 40 0"/>
+<text class="v" x="340" y="-32" text-anchor="start">NPN, β ≥ 30</text>
+<text class="n hot" x="340" y="-17" text-anchor="start">872 mW, 218 % of rating</text>
+<path class="w" d="M320-26V-56M320 26V36H352V0"/>
+<path class="w" d="M310 -56H330"/>
+<text class="n" x="320" y="-63" text-anchor="middle">supply</text>
+<path class="w" d="M352 0H362"/>
+<path class="w" d="M362 0H483"/>
+<circle class="t" cx="0" cy="0" r="4"/>
+<text class="v" x="-11" y="-3" text-anchor="end">in</text>
+<text class="n" x="-11" y="12" text-anchor="end">9–15 V</text>
+<circle class="t" cx="483" cy="0" r="4"/>
+<text class="v" x="494" y="-3" text-anchor="start">out</text>
+<text class="n" x="494" y="12" text-anchor="start">≤ 80 mA</text>
+</svg>
