@@ -211,6 +211,7 @@ work.
 | `Filters` | AC coupling, a loudspeaker crossover, a voice preamplifier |
 | `Flagship`, `FlagshipOrder` | the seven-stage filter, a version with winding resistance, a high-pass filter, and the proof that fewer stages are not enough |
 | `Power` | LED on a pin, Zener supply, 80 mA regulator, inverters, level shifter, protected analog input |
+| [`Adversarial`](docs/adversarial.md) | Searching for circuits that pass the LED and sensor specifications while defeating their intended purpose |
 | `Ratings`, `PowerCrossover` | designs that overload a part and designs that don't: supplies, jump start, a crossover for a 49 W amplifier |
 | `Impossible`, `RatingLimits`, `PowerLimits`, `ZenerLimits` | proofs that no small circuit meets a specification |
 | `Modular`, `Errors` | combining verified blocks; what error messages look like |
